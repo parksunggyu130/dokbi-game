@@ -1,6 +1,6 @@
 # 독비천하
 
-무협소설 《독비천하》를 바탕으로 만든 안드로이드 게임입니다. (시험판: 흑풍령 스테이지)
+무협소설 《독비천하》를 바탕으로 만든 안드로이드 게임입니다. (시험판: 15개 스테이지, 소설 읽기)
 
 **[설치 파일 받기 (dokbi.apk)](https://github.com/parksunggyu130/dokbi-game/releases/latest/download/dokbi.apk)**
 
